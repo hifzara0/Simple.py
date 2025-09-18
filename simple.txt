@@ -1,0 +1,4 @@
+Enter your name: Hifza
+Hello Hifza, have a nice day
+
+[Program finished]
